@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "dbbd75c0137a199f4357f7ec17ed991abdc12db7a8ed9f85a34e818fd8c04086",
+  "rows": 2675301,
+  "first": "2017-01-01T00:01:00+00:00",
+  "last": "2022-03-01T03:43:00+00:00",
+  "duplicate_rows": 0,
+  "invalid_ohlc": 0,
+  "zero_btc_volume": 93008,
+  "unchanged_close_transitions": 213732,
+  "unchanged_transitions_with_zero_volume": 92826,
+  "unchanged_transitions_with_positive_volume": 120906,
+  "longest_equal_close_run_bars": 288,
+  "longest_equal_close_run_elapsed_minutes": 287,
+  "longest_equal_close_run_utc_start": "2020-04-25T19:57:00+00:00",
+  "longest_equal_close_run_utc_end": "2020-04-26T00:44:00+00:00",
+  "missing_btc_volume": 0,
+  "negative_btc_volume": 0,
+  "missing_minutes": 39322,
+  "gaps": 7
+}

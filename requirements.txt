@@ -1,0 +1,11 @@
+# Reference environment for the analysis (Python 3.11.8)
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.11.4
+scikit-learn==1.5.1
+threadpoolctl==3.5.0
+joblib==1.2.0
+matplotlib==3.9.2
+# Figure and PDF rendering
+Pillow==12.0.0
+reportlab==4.4.9

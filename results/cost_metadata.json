@@ -1,0 +1,15 @@
+{
+  "scheduled_start": "2020-01-01 00:01:00+00:00",
+  "scheduled_liquidation": "2022-03-01 00:01:00+00:00",
+  "first_benchmark_trade": "2020-01-01 00:01:00+00:00",
+  "liquidation_fill": "2022-03-01 00:01:00+00:00",
+  "causal_hourly_signals_in_window": 18233,
+  "fillable_signal_orders": 18228,
+  "expired_or_superseded_orders": 5,
+  "fillable_orders_delayed_by_no_print": 174,
+  "expected_hourly_decisions": 18960,
+  "source_minute_to_earliest_fill_minutes": 2,
+  "ridge_break_even_oneway_bps": 1.7907311818228533,
+  "buy_hold_break_even_oneway_bps": 7155.612201836652,
+  "cash_break_even_oneway_bps": null
+}
